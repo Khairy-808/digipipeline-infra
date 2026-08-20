@@ -1048,9 +1048,9 @@ This Terraform project demonstrates:
 
 ## Author
 
-**Ahmed Rabie**
+**Mohanad Khairy**
 DevOps Engineer
 
-GitHub: [ahmedrabe33](https://github.com/ahmedrabe33)
+GitHub: [Khairy-808](https://github.com/Khairy-808)
 
 Built as part of the **DigiPipeline DevOps Project**.

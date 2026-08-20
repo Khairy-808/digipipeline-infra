@@ -62,7 +62,7 @@ Then the full platform can be built using one command.
 ### 1. Clone the infrastructure repository
 
 ```bash
-git clone https://github.com/ahmedrabe33/digipipeline-infra.git
+git clone https://github.com/Khairy-808/digipipeline-infra.git
 cd digipipeline-infra
 ```
 
@@ -1755,9 +1755,9 @@ This project demonstrates practical DevOps and Cloud Engineering skills:
 
 ## Author
 
-**Ahmed Rabie**
+**Mohanad Khairy**
 DevOps Engineer
 
-GitHub: [ahmedrabe33](https://github.com/ahmedrabe33)
+GitHub: [Khairy-808](https://github.com/Khairy-808)
 
 Built as part of the **DigiPipeline DevOps Project**.

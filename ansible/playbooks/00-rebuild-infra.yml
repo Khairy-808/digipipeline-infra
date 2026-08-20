@@ -25,8 +25,8 @@
     app_ingress_name: "{{ lookup('env', 'DIGIPIPELINE_APP_INGRESS_NAME') | default(app_name ~ '-ingress', true) }}"
     app_secret_name: "{{ lookup('env', 'DIGIPIPELINE_APP_SECRET_NAME') | default('app-secrets', true) }}"
 
-    app_repo_url: "{{ lookup('env', 'DIGIPIPELINE_APP_REPO_URL') | default('https://github.com/ahmedrabe33/digipipeline-app.git', true) }}"
-    gitops_repo_url: "{{ lookup('env', 'DIGIPIPELINE_GITOPS_REPO_URL') | default('https://github.com/ahmedrabe33/digipipeline-gitops.git', true) }}"
+    app_repo_url: "{{ lookup('env', 'DIGIPIPELINE_APP_REPO_URL') | default('https://github.com/Khairy-808/digipipeline-app.git', true) }}"
+    gitops_repo_url: "{{ lookup('env', 'DIGIPIPELINE_GITOPS_REPO_URL') | default('https://github.com/Khairy-808/digipipeline-gitops.git', true) }}"
     gitops_branch: "{{ lookup('env', 'DIGIPIPELINE_GITOPS_BRANCH') | default('main', true) }}"
     gitops_app_path: "{{ lookup('env', 'DIGIPIPELINE_GITOPS_APP_PATH') | default('k8s/overlays/development', true) }}"
 
